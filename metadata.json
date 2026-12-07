@@ -1,0 +1,6 @@
+{
+  "name": "Galaxy Defender",
+  "description": "A complete Java-based 2D Space Shooter game featuring Q-Learning adaptive enemy AI, OOP architecture, boss battles, weapon upgrades, and an interactive browser simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
